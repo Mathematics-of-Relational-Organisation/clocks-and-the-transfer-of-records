@@ -1,0 +1,39 @@
+{
+  "series": "The Mathematics of Relational Organisation",
+  "volume": "Volume VI",
+  "title": "Clocks and the Transfer of Records",
+  "subtitle": "Conditional histories, delayed delivery and recognition",
+  "author": "Serdar Yaman",
+  "date": "December 2026",
+  "edition": "Review edition",
+  "slug": "clocks-and-the-transfer-of-records",
+  "requires": [
+    "what-present-relations-determine",
+    "distinctions-in-relation",
+    "native-dynamics-and-reachability",
+    "records-and-prediction"
+  ],
+  "orcid": "0009-0005-8060-5126",
+  "version": "1.0.0",
+  "release_date": "2026-12-15",
+  "publication_doi": "10.5281/zenodo.25221843",
+  "software_doi": "10.5281/zenodo.25221847",
+  "summary": "Can a participant recognise when a record arrives and when it should pass the record on? We compare a conditional history inside one state with a sequence of actual registrations. Delayed perfect delivery at a sharp variance bound fixes a receiving curve. In a four-site relay all site probabilities can agree at two extents with opposite onward currents. A joint reading recovers the trajectory for a specified continuation. A finite contact network then separates recognising a handover from querying a probability at chosen instants.",
+  "publication_type": "working-paper",
+  "focus": 6,
+  "prerequisites": [
+    "records-and-prediction"
+  ],
+  "leanRoots": [
+    ".",
+    "relay"
+  ],
+  "software_summary": "The formal companion covers selected steps in Volume VI on clock recovery, relay bounds, delivery and finite histories. The examples reproduce the relay curve, two clock events, the finite contact search and the repeated word calculation.",
+  "keywords": [
+    "conditional histories",
+    "quantum clocks",
+    "information transfer",
+    "finite networks"
+  ],
+  "availability": "Run `make examples` to reproduce the counter and clock comparisons, the receiving laws, the relay curve and the finite contact calculations, including the return test on all 27 triples. No new experimental data are reported."
+}

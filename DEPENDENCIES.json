@@ -1,0 +1,22 @@
+{
+  "what-present-relations-determine": {
+    "version": "1.0.0",
+    "work": "Volume I",
+    "manifest_sha256": "5a719e5705b71102056c29ed63a005fb4778ae597664024d95a8937b722bbb52"
+  },
+  "distinctions-in-relation": {
+    "version": "1.0.0",
+    "work": "Volume II",
+    "manifest_sha256": "e8073d9c3ce9b3aee073264e85e7709e7d70342a1c448efc9d69a16472e60355"
+  },
+  "native-dynamics-and-reachability": {
+    "version": "1.0.0",
+    "work": "Volume III",
+    "manifest_sha256": "b65d28ce77a08fec06ecb7a07ad69e97ed04dee65046ca5805dda6a1a70c6aeb"
+  },
+  "records-and-prediction": {
+    "version": "1.0.0",
+    "work": "Volume IV",
+    "manifest_sha256": "fc162860eb58789736b24da34f3d8b98a5ef8c650a1ff3472a329e3ab447f4bc"
+  }
+}

@@ -1,0 +1,12 @@
+
+\node[lead,anchor=west] at (3,56) {Clock event};
+\node[lead,anchor=west] at (3,30) {Receiver given the clock event};
+\foreach \x/\lab in {35/0,90/{1/2},145/1}{
+  \draw[gridline] (\x,7)--(\x,24) (\x,34)--(\x,51);
+  \node[note] at (\x,3) {$\lab$};
+}
+\foreach \y/\s/\v/\lab/\c in {46/6/0.8/{4/5}/accent,37/2/0.8/{4/5}/brick,20/6/0.28125/{9/32}/accent,11/2/0.375/{3/8}/brick}{
+  \node[note,anchor=east] at (31,\y) {$c=1/\s$};
+  \fill[\c] (35,\y-2) rectangle (35+110*\v,\y+2);
+  \node[note,anchor=west] at (37+110*\v,\y) {$\lab$};
+}

@@ -1,0 +1,35 @@
+volume,id,number,kind,title,page,source,line,section
+Volume VI,T.3,1.1,Proposition,Synchronisation underdetermination,5,clocks-and-the-transfer-of-records.md,57,1. Ordering and conditioning a history / 1.1 From transmission to synchronisation
+Volume VI,T.4,1.2,Theorem,Conditional evolution and invariant records,6,clocks-and-the-transfer-of-records.md,84,1. Ordering and conditioning a history / 1.2 Conditional histories and access to the clock
+Volume VI,T.5,1.3,Proposition,History access,7,clocks-and-the-transfer-of-records.md,123,1. Ordering and conditioning a history / 1.2 Conditional histories and access to the clock
+Volume VI,C.9,1.4,Proposition,Present-state history ambiguity,7,clocks-and-the-transfer-of-records.md,138,1. Ordering and conditioning a history / 1.3 The present record and its preparation
+Volume VI,T.6,1.5,Definition,Finite intrinsic counter,8,clocks-and-the-transfer-of-records.md,150,1. Ordering and conditioning a history / 1.4 Cyclic counters and perfect registration
+Volume VI,T.7,1.6,Theorem,Counter and registration criteria,8,clocks-and-the-transfer-of-records.md,156,1. Ordering and conditioning a history / 1.4 Cyclic counters and perfect registration
+Volume VI,T.16,1.7,Theorem,Finite counter error,11,clocks-and-the-transfer-of-records.md,246,1. Ordering and conditioning a history / 1.5 How legible is a long clock?
+Volume VI,T.20,2.1,Theorem,Sharp conditional ranges with retained records,12,clocks-and-the-transfer-of-records.md,296,2. What a clock can predict / 2.1 Predictions constrained by retained records
+Volume VI,T.21,2.2,Theorem,Complete native receiving-law range,14,clocks-and-the-transfer-of-records.md,383,2. What a clock can predict / 2.2 Which receiving laws can a native writer realise?
+Volume VI,T.22,2.3,Theorem,Isolation and repetition do not select a receiving law,19,clocks-and-the-transfer-of-records.md,522,2. What a clock can predict / 2.3 Repeated encounters and the first recorded bit
+Volume VI,T.41,2.4,Theorem,Continuation from the first probability,20,clocks-and-the-transfer-of-records.md,574,2. What a clock can predict / 2.3 Repeated encounters and the first recorded bit
+Volume VI,T.23,2.5,Proposition,Conditional commonality,21,clocks-and-the-transfer-of-records.md,598,2. What a clock can predict / 2.4 Agreement and ambiguity with a common clock
+Volume VI,T.24,2.6,Theorem,Matched native clock records with different conditional laws,22,clocks-and-the-transfer-of-records.md,631,2. What a clock can predict / 2.4 Agreement and ambiguity with a common clock
+Volume VI,T.25,2.7,Proposition,Sharp conditional comparison,25,clocks-and-the-transfer-of-records.md,718,2. What a clock can predict / 2.5 Conditional error on the admitted support
+Volume VI,O.62,3.1,Theorem,Positive completion and common conditional queries,26,clocks-and-the-transfer-of-records.md,754,"3. Recording, recovery and renewal / 3.1 When do present correlations determine a prediction?"
+Volume VI,O.63,3.2,Construction,Common receiver conditions with an unresolved source,28,clocks-and-the-transfer-of-records.md,804,"3. Recording, recovery and renewal / 3.2 An interface determined by the receiver"
+Volume VI,O.64,3.3,Construction,"Funded wait, record and recovery cycle",29,clocks-and-the-transfer-of-records.md,855,"3. Recording, recovery and renewal / 3.3 Recording and recovery with a retained history"
+Volume VI,T.26,3.4,Theorem,Finite history capacity,32,clocks-and-the-transfer-of-records.md,936,"3. Recording, recovery and renewal / 3.4 Decoding capacity and renewal of ready records"
+Volume VI,T.27,3.5,Proposition,Pure reset and the complete rest register,33,clocks-and-the-transfer-of-records.md,956,"3. Recording, recovery and renewal / 3.4 Decoding capacity and renewal of ready records"
+Volume VI,T.28,3.6,Proposition,No new exact plateau under one finite native family,33,clocks-and-the-transfer-of-records.md,971,"3. Recording, recovery and renewal / 3.5 An internal controller and its retention windows"
+Volume VI,T.29,3.7,Construction,Native execution of a supplied finite programme,34,clocks-and-the-transfer-of-records.md,982,"3. Recording, recovery and renewal / 3.5 An internal controller and its retention windows"
+Volume VI,R.58,4.1,Theorem,Delayed receipt and return,36,clocks-and-the-transfer-of-records.md,1040,4. Delayed delivery and the return law / 4.1 A common receiving law for delayed delivery
+Volume VI,R.59,4.2,Proposition,Recomputed local realisation,38,clocks-and-the-transfer-of-records.md,1095,4. Delayed delivery and the return law / 4.2 Building the links from local interactions
+Volume VI,R.60,4.3,Theorem,Which links act at the bound,39,clocks-and-the-transfer-of-records.md,1117,4. Delayed delivery and the return law / 4.3 Which links carry the fastest transfer?
+Volume VI,R.61,4.4,Theorem,Accumulation of intermediate records,40,clocks-and-the-transfer-of-records.md,1144,4. Delayed delivery and the return law / 4.4 What intermediate records select
+Volume VI,T.30,5.1,Proposition,Reflection at a complete real state,42,clocks-and-the-transfer-of-records.md,1189,5. Where will a received distinction go next? / 5.1 Exact receipt and the direction of motion
+Volume VI,T.31,5.2,Construction,A perfect local record with opposite onward currents,42,clocks-and-the-transfer-of-records.md,1203,5. Where will a received distinction go next? / 5.1 Exact receipt and the direction of motion
+Volume VI,T.32,5.3,Theorem,Information sufficient for every later occupation probability,45,clocks-and-the-transfer-of-records.md,1259,5. Where will a received distinction go next? / 5.2 What an internal reading determines after receipt
+Volume VI,T.34,5.4,Theorem,Calibration without a measured writing angle,48,clocks-and-the-transfer-of-records.md,1347,5. Where will a received distinction go next? / 5.3 Calibration by a stationary label
+Volume VI,T.35,5.5,Theorem,Prediction from overlapping clock reports,49,clocks-and-the-transfer-of-records.md,1394,5. Where will a received distinction go next? / 5.4 Testing the phase resolution of a clock
+Volume VI,T.36,5.6,Theorem,A sharp phase test and a later forecast,50,clocks-and-the-transfer-of-records.md,1423,5. Where will a received distinction go next? / 5.4 Testing the phase resolution of a clock
+Volume VI,T.37,5.7,Proposition,A readable completion flag,51,clocks-and-the-transfer-of-records.md,1453,5. Where will a received distinction go next? / 5.5 Registration without a prescribed writing duration
+Volume VI,T.33,6.1,Proposition,Two independent local decisions,53,clocks-and-the-transfer-of-records.md,1495,6. Recognising and testing a handover / 6.1 Recognising a handover without counting contacts
+Volume VI,T.38,6.2,Theorem,Fixed and adaptive tests for the binary future,59,clocks-and-the-transfer-of-records.md,1641,6. Recognising and testing a handover / 6.3 How many readings identify a future or a return?

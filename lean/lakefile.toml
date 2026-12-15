@@ -1,0 +1,78 @@
+name = "mroVolumeVI"
+defaultTargets = ["MroVolumeVI", "MroVolumeVIRelay"]
+leanOptions = { autoImplicit = false, relaxedAutoImplicit = false }
+
+[[lean_lib]]
+name = "MroVolumeVI"
+roots = [
+  "Applications.Conditions",
+  "Applications.Delivery",
+  "Applications.InternalCalibration",
+  "Applications.NativeContacts",
+  "Applications.Routes.Calibration",
+  "Applications.Routes.Catalogue",
+  "Applications.Routes.Common",
+  "Applications.Routes.GroupReading",
+  "Applications.Routes.History",
+  "Applications.Routes.Information",
+  "Applications.Routes.LocalLimit",
+  "Applications.Routes.Necessity",
+  "Applications.Routes.Obstruction",
+  "Applications.Routes.Pooling",
+  "Applications.Routes.Receiving",
+  "Applications.Routes.RelayLevels",
+  "Applications.Routes.RelaySignal",
+  "Applications.Routes.Reset",
+  "Applications.Routes.Resonance",
+  "Applications.Routes.ResponseLoss",
+  "Applications.Routes.Selection",
+  "Applications.Routes.SharedReference",
+  "Applications.Routes.Thirteen",
+  "Applications.Routes.Witness",
+  "MroClocks.ConditionalClock",
+  "MroClocks.ControllerWindow",
+  "MroClocks.OperationalIdentification",
+  "MroClocks.RecordCapacity",
+  "MroClocks.RelationalClockSelection",
+  "MroClocks.RelationalPrediction",
+  "MroClocks.SignalTiming",
+  "MroClocks.Receiver"
+]
+
+[[lean_lib]]
+name = "MroVolumeVIRelay"
+srcDir = "relay"
+roots = [
+  "Bound",
+  "Budget",
+  "Completion",
+  "Current",
+  "Evidence",
+  "Handoff",
+  "LocalCue",
+  "MemorySize",
+  "Modes",
+  "Native",
+  "Orbit",
+  "Passage",
+  "Readings",
+  "Reflection",
+  "Sharp",
+  "Ternary"
+]
+
+[[require]]
+name = "presentRelations"
+path = "../../what-present-relations-determine/lean"
+
+[[require]]
+name = "distinctionsInRelation"
+path = "../../distinctions-in-relation/lean"
+
+[[require]]
+name = "mroVolumeIII"
+path = "../../native-dynamics-and-reachability/lean"
+
+[[require]]
+name = "mroVolumeIV"
+path = "../../records-and-prediction/lean"

@@ -1,0 +1,18 @@
+% O.64. The controlled reflection acts on work, never on an old archive.
+\node[lead,anchor=west] at (1,62) {Before the first round};
+\node[note,anchor=west] at (1,54) {Write the sector into $F$ once.};
+\node[lead,anchor=west] at (67,62) {One round on the active sector};
+\node[note,anchor=west] at (67,54) {Two new pointers start ready.};
+\draw[gridline] (60,51)--(60,65);
+\foreach \x/\nr/\s/\t in {19/1/Wait/{$v\to v_\theta$},59/2/Clock write/{$B_+\to b$},99/3/Receiver write/{$E_+\to e$},141/4/Recover/{$H_{be}s_{be}=v$}} {
+ \draw[wire,rounded corners=1.2mm,fill=light] (\x-17,28) rectangle (\x+17,46);
+ \node[platecap] at (\x,41) {\nr.\ \s};
+ \node[note] at (\x,33) {\t};
+}
+\foreach \a/\b in {36/42,76/82,116/124} \draw[wire,->] (\a,37)--(\b,37);
+\draw[wire,->,rounded corners=1.5mm] (141,28)--(141,7)--(19,7)--(19,28);
+\foreach \x/\lab in {59/b,99/e}{
+ \draw[wire,brick,->] (\x,28)--(\x,21);
+ \node[note,anchor=north] at (\x,21) {Keep $\lab$};
+}
+\node[platecap,fill=white,inner sep=3pt] at (80,7) {Next round with the same work marginal};

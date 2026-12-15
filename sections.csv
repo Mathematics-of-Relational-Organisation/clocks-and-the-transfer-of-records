@@ -1,0 +1,47 @@
+volume,level,heading,source,line
+Volume VI,2,Abstract,clocks-and-the-transfer-of-records.md,13
+Volume VI,2,Question and prerequisites,clocks-and-the-transfer-of-records.md,17
+Volume VI,2,1. Ordering and conditioning a history,clocks-and-the-transfer-of-records.md,25
+Volume VI,3,1.1 From transmission to synchronisation,clocks-and-the-transfer-of-records.md,29
+Volume VI,3,1.2 Conditional histories and access to the clock,clocks-and-the-transfer-of-records.md,67
+Volume VI,3,1.3 The present record and its preparation,clocks-and-the-transfer-of-records.md,132
+Volume VI,3,1.4 Cyclic counters and perfect registration,clocks-and-the-transfer-of-records.md,148
+Volume VI,3,1.5 How legible is a long clock?,clocks-and-the-transfer-of-records.md,216
+Volume VI,2,2. What a clock can predict,clocks-and-the-transfer-of-records.md,288
+Volume VI,3,2.1 Predictions constrained by retained records,clocks-and-the-transfer-of-records.md,292
+Volume VI,3,2.2 Which receiving laws can a native writer realise?,clocks-and-the-transfer-of-records.md,359
+Volume VI,3,2.3 Repeated encounters and the first recorded bit,clocks-and-the-transfer-of-records.md,512
+Volume VI,3,2.4 Agreement and ambiguity with a common clock,clocks-and-the-transfer-of-records.md,594
+Volume VI,3,2.5 Conditional error on the admitted support,clocks-and-the-transfer-of-records.md,716
+Volume VI,2,"3. Recording, recovery and renewal",clocks-and-the-transfer-of-records.md,736
+Volume VI,3,3.1 When do present correlations determine a prediction?,clocks-and-the-transfer-of-records.md,740
+Volume VI,3,3.2 An interface determined by the receiver,clocks-and-the-transfer-of-records.md,795
+Volume VI,3,3.3 Recording and recovery with a retained history,clocks-and-the-transfer-of-records.md,851
+Volume VI,3,3.4 Decoding capacity and renewal of ready records,clocks-and-the-transfer-of-records.md,931
+Volume VI,3,3.5 An internal controller and its retention windows,clocks-and-the-transfer-of-records.md,969
+Volume VI,2,4. Delayed delivery and the return law,clocks-and-the-transfer-of-records.md,1024
+Volume VI,3,4.1 A common receiving law for delayed delivery,clocks-and-the-transfer-of-records.md,1028
+Volume VI,3,4.2 Building the links from local interactions,clocks-and-the-transfer-of-records.md,1087
+Volume VI,3,4.3 Which links carry the fastest transfer?,clocks-and-the-transfer-of-records.md,1115
+Volume VI,3,4.4 What intermediate records select,clocks-and-the-transfer-of-records.md,1140
+Volume VI,2,5. Where will a received distinction go next?,clocks-and-the-transfer-of-records.md,1181
+Volume VI,3,5.1 Exact receipt and the direction of motion,clocks-and-the-transfer-of-records.md,1185
+Volume VI,3,5.2 What an internal reading determines after receipt,clocks-and-the-transfer-of-records.md,1255
+Volume VI,3,5.3 Calibration by a stationary label,clocks-and-the-transfer-of-records.md,1328
+Volume VI,3,5.4 Testing the phase resolution of a clock,clocks-and-the-transfer-of-records.md,1385
+Volume VI,3,5.5 Registration without a prescribed writing duration,clocks-and-the-transfer-of-records.md,1449
+Volume VI,2,6. Recognising and testing a handover,clocks-and-the-transfer-of-records.md,1481
+Volume VI,3,6.1 Recognising a handover without counting contacts,clocks-and-the-transfer-of-records.md,1485
+Volume VI,3,6.2 Different contact orders with a common prediction,clocks-and-the-transfer-of-records.md,1532
+Volume VI,3,6.3 How many readings identify a future or a return?,clocks-and-the-transfer-of-records.md,1621
+Volume VI,3,6.4 Making a return visible and paying for the report,clocks-and-the-transfer-of-records.md,1688
+Volume VI,3,6.5 Renewal and the choice of route,clocks-and-the-transfer-of-records.md,1743
+Volume VI,3,6.6 What a participant can calibrate,clocks-and-the-transfer-of-records.md,1783
+Volume VI,2,Conclusion,clocks-and-the-transfer-of-records.md,1805
+Volume VI,2,Notation and proof guide,clocks-and-the-transfer-of-records.md,1821
+Volume VI,3,Results used from earlier volumes,clocks-and-the-transfer-of-records.md,1838
+Volume VI,2,Formal verification,clocks-and-the-transfer-of-records.md,1849
+Volume VI,2,Index of results,clocks-and-the-transfer-of-records.md,1867
+Volume VI,2,References,clocks-and-the-transfer-of-records.md,1873
+Volume VI,2,Data availability,clocks-and-the-transfer-of-records.md,1887
+Volume VI,2,Publication details,clocks-and-the-transfer-of-records.md,1893

@@ -1,0 +1,40 @@
+cff-version: "1.2.0"
+message: "Cite the manuscript for the mathematics. Cite the software version and Lean declaration for a formal result. Only the original Lean 4 and Python source code is licensed under Apache 2.0."
+type: software
+title: "Clocks and the Transfer of Records — Lean proofs and verification programs"
+authors:
+  - family-names: "Yaman"
+    given-names: "Serdar"
+    orcid: "https://orcid.org/0009-0005-8060-5126"
+repository-code: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records"
+license-url: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records/blob/v1.0.0/LICENSE"
+abstract: "The formal companion covers selected steps in Volume VI on clock recovery, relay bounds, delivery and finite histories. The examples reproduce the relay curve, two clock events, the finite contact search and the repeated word calculation."
+keywords:
+  - "conditional histories"
+  - "quantum clocks"
+  - "information transfer"
+  - "finite networks"
+  - "Lean 4"
+  - "formal verification"
+version: "1.0.0"
+doi: "10.5281/zenodo.25221847"
+date-released: "2026-12-15"
+preferred-citation:
+  type: report
+  notes: "Working paper"
+  title: "Clocks and the Transfer of Records — Conditional histories, delayed delivery and recognition"
+  authors:
+    - family-names: "Yaman"
+      given-names: "Serdar"
+      orcid: "https://orcid.org/0009-0005-8060-5126"
+  edition: "Review edition"
+  year: 2026
+  copyright: "© 2026 Serdar Yaman. All rights reserved."
+  license-url: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records/blob/v1.0.0/LICENSE-DOCS"
+  version: "1.0.0"
+  collection-title: "The Mathematics of Relational Organisation"
+  volume: "VI"
+  doi: "10.5281/zenodo.25221843"
+  publisher:
+    name: "Zenodo"
+  date-published: "2026-12-15"

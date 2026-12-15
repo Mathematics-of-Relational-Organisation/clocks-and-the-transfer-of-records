@@ -1,0 +1,23 @@
+% T.31. Each column is a reachable assignment. Letter and fill encode status.
+\node[lead,anchor=west] at (1,63) {Transfer along $S\to M\to R\to F$};
+\node[note,anchor=east] at (158,63) {Active $A$ \quad Held $H$ \quad Vacant $V$};
+\fill[light,rounded corners=1.4mm] (81,12) rectangle (158,56);
+\foreach \x/\first/\second/\third/\last/\amp in
+  {22/A/V/V/V/x,59/H/A/V/V/iy,99/H/H/A/V/{-z},139/H/H/H/A/{-iw}} {
+ \foreach \shift/\site/\letter in {-12/S/\first,-4/M/\second,4/R/\third,12/F/\last} {
+  \node[platecap] at (\x+\shift,50) {\site};
+  \edef\sym{\letter}
+  \def\act{A}\def\held{H}
+  \ifx\sym\act\def\bg{accent}\def\fg{white}\else
+  \ifx\sym\held\def\bg{mid}\def\fg{ink}\else\def\bg{white}\def\fg{ink}\fi\fi
+  \node[draw=ink,fill=\bg,text=\fg,line width=.45pt,rounded corners=.6mm,
+    minimum width=7mm,minimum height=10mm,inner sep=0pt] at (\x+\shift,39) {$\letter$};
+ }
+ \node[note] at (\x,26) {$\amp$};
+}
+\foreach \a/\b/\z in {38/43/a,75/83/b,115/123/c}{
+ \draw[wire,{Stealth[length=1.5mm]}-{Stealth[length=1.5mm]}] (\a,39)--(\b,39);
+ \node[note] at ({(\a+\b)/2},45) {$\z$};
+}
+\node[platecap] at (119,17) {Receipt at $R$};
+\node[note] at (80,6) {At $T$ and $\pi-T$ only the last two configurations have nonzero weight.};

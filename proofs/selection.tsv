@@ -1,0 +1,409 @@
+context	module	declaration	scope
+Chapter 1	DistinctionsDynamics.RelationalClosure	DistinctionsDynamics.RelationalClosure.aggregate_reliability	§1.4, after Theorem 1.6. Given perfect registration on the list, this bounds the total weight of reports outside it. The Gram matrix estimate of Theorem 1.7 is proved in the text.
+Chapter 2	MroClocks.OperationalIdentification	DistinctionsDynamics.OperationalIdentification.finiteRecordLaw_matrix_bridge	§2.2. Matrix realisations of prefix events and binary endpoint laws. The chronological construction in Theorem 2.2 requires a separate argument.
+Chapter 2	MroClocks.OperationalIdentification	DistinctionsDynamics.OperationalIdentification.complete_binary_law_matrix_realization	§2.2. Matrix realisations of prefix events and binary endpoint laws. The chronological construction in Theorem 2.2 requires a separate argument.
+T.21	MroClocks.OperationalIdentification	DistinctionsDynamics.OperationalIdentification.branchProduct_eq_prefixWeight	Multiplying the branch probabilities recovers the prefix mass. The text constructs and counts the native acts that realise the law.
+Chapter 2	MroClocks.OperationalIdentification	DistinctionsDynamics.OperationalIdentification.binary_unread_record_overlap	Related calculation on recording. Overlap of a binary pure preparation with its dephased density.
+O.62	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.zero_positive_reading_support	A positive operator of zero expectation annihilates the support. The graph completion and the criterion for a common profile are proved in the text.
+O.63	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.qutrit_relations_do_not_determine_state	Two compatible three-level states, the two-level clock projection, its weight 3/7, the Fourier weight 1/3 and the conditional cosine readings. The conversion from extent to phase is written.
+O.63	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.alignedClock_isProj	Two compatible three-level states, the two-level clock projection, its weight 3/7, the Fourier weight 1/3 and the conditional cosine readings. The conversion from extent to phase is written.
+O.63	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.alignedClock_compression	Two compatible three-level states, the two-level clock projection, its weight 3/7, the Fourier weight 1/3 and the conditional cosine readings. The conversion from extent to phase is written.
+O.63	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.alignedClock_reading	Two compatible three-level states, the two-level clock projection, its weight 3/7, the Fourier weight 1/3 and the conditional cosine readings. The conversion from extent to phase is written.
+O.63	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.alignedClock_cosine	Two compatible three-level states, the two-level clock projection, its weight 3/7, the Fourier weight 1/3 and the conditional cosine readings. The conversion from extent to phase is written.
+O.63	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.qutrit_relations_determine_query	Two compatible three-level states, the two-level clock projection, its weight 3/7, the Fourier weight 1/3 and the conditional cosine readings. The conversion from extent to phase is written.
+O.63	MroClocks.RelationalPrediction	DistinctionsDynamics.RelationalPrediction.qutrit_conditional_cosine	Two compatible three-level states, the two-level clock projection, its weight 3/7, the Fourier weight 1/3 and the conditional cosine readings. The conversion from extent to phase is written.
+O.64	DistinctionsDynamics.ClockRecovery	DistinctionsDynamics.ClockRecovery.compilerReflection_transports	Controlled recovery on the stated branches and its unread-state mean. The qutrit induction and resource count need the construction.
+O.64	DistinctionsDynamics.ClockRecovery	DistinctionsDynamics.ClockRecovery.compiled_recovery_mean	Controlled recovery on the stated branches and its unread-state mean. The qutrit induction and resource count need the construction.
+O.64	DistinctionsDynamics.ClockRecovery	DistinctionsDynamics.ClockRecovery.controlled_compiler	Controlled recovery on the stated branches and its unread-state mean. The qutrit induction and resource count need the construction.
+O.64	DistinctionsDynamics.ClockRecovery	DistinctionsDynamics.ClockRecovery.controlled_preserves_records	Controlled recovery on the stated branches and its unread-state mean. The qutrit induction and resource count need the construction.
+T.3	MroClocks.SignalTiming	DistinctionsDynamics.SignalTiming.distinct_arrivals_same_endpoints	Timing ambiguity, positive allocations and the extra symmetry condition.
+T.3	MroClocks.SignalTiming	DistinctionsDynamics.SignalTiming.positive_allocations_iff	Timing ambiguity, positive allocations and the extra symmetry condition.
+T.3	MroClocks.SignalTiming	DistinctionsDynamics.SignalTiming.symmetric_allocation_iff	Timing ambiguity, positive allocations and the extra symmetry condition.
+T.4	MroClocks.ConditionalClock	DistinctionsDynamics.ConditionalClock.conditionalReading_pullback	Pullback of a conditional reading when the clock unitary commutes with the clock marginal. The Schmidt argument and the characterisation of nonconstant histories use the cited result.
+Chapter 1	MroClocks.ConditionalClock	DistinctionsDynamics.ConditionalClock.marginalLogUnitary_receiver_invariant	§1.2. Invariance of the unread marginal under a local clock unitary and a numerical example of distinct conditional readings.
+Chapter 1	MroClocks.ConditionalClock	DistinctionsDynamics.ConditionalClock.witness_conditional_readings	§1.2. Invariance of the unread marginal under a local clock unitary and a numerical example of distinct conditional readings.
+Chapter 2	MroClocks.RelationalClockSelection	DistinctionsDynamics.RelationalClockSelection.conditional_from_support_certificate	A sufficient condition for a fixed conditional ratio on a given support. Proposition 2.5 uses a common denominator and is proved in the text.
+T.25	MroClocks.RelationalClockSelection	DistinctionsDynamics.RelationalClockSelection.conditional_relative_error	The two operator inequalities imply the conditional error bound on every input of positive event weight. The sharp converse uses the cited result.
+T.24	MroClocks.RelationalClockSelection	DistinctionsDynamics.RelationalClockSelection.matched_clock_does_not_determine_receiver	The two endpoint tables have equal clock weight and conditional probabilities 9/32 and 3/8. The native evolution and writers are derived in the text.
+T.24	MroClocks.RelationalClockSelection	DistinctionsDynamics.RelationalClockSelection.endpoint_conditional_laws	The two endpoint tables have equal clock weight and conditional probabilities 9/32 and 3/8. The native evolution and writers are derived in the text.
+T.26	MroClocks.RecordCapacity	DistinctionsDynamics.RecordCapacity.perfect_decoding_cardinality	Bounds on the number of perfectly decoded labels and on success given a bound on the largest prior. The sharper sum over the largest priors uses the cited result.
+T.26	MroClocks.RecordCapacity	DistinctionsDynamics.RecordCapacity.decodingSuccess_le_maxPrior_dimension	Bounds on the number of perfectly decoded labels and on success given a bound on the largest prior. The sharper sum over the largest priors uses the cited result.
+T.26	MroClocks.RecordCapacity	DistinctionsDynamics.RecordCapacity.sequence_decoding_capacity	Bounds on the number of perfectly decoded labels and on success given a bound on the largest prior. The sharper sum over the largest priors uses the cited result.
+T.29	DistinctionsDynamics.AutonomousProgram	DistinctionsDynamics.AutonomousProgram.fourierMatrix_gram	Fourier and room identities for the supplied programme. See the text for the compilation argument.
+T.29	DistinctionsDynamics.AutonomousProgram	DistinctionsDynamics.AutonomousProgram.fourier_diagonal_shift	Fourier and room identities for the supplied programme. See the text for the compilation argument.
+T.29	DistinctionsDynamics.AutonomousProgram	DistinctionsDynamics.AutonomousProgram.native_room_weight_preserved	Fourier and room identities for the supplied programme. See the text for the compilation argument.
+T.29	MroClocks.ControllerWindow	DistinctionsDynamics.ControllerWindow.historyEmbedding_isometry	The history isometry, the reduced data mixture and the error in a reading given concentration in the specified window. The text derives the concentration estimate.
+T.29	MroClocks.ControllerWindow	DistinctionsDynamics.ControllerWindow.history_data_marginal	The history isometry, the reduced data mixture and the error in a reading given concentration in the specified window. The text derives the concentration estimate.
+T.29	MroClocks.ControllerWindow	DistinctionsDynamics.ControllerWindow.history_unread_effect_error	The history isometry, the reduced data mixture and the error in a reading given concentration in the specified window. The text derives the concentration estimate.
+T.38	MroClocks.Receiver	Organization.Receiver.complete	The contact recurrence, period, fourteen representatives, initial split and separating codes. Both lower bounds are proved in the text.
+T.38	MroClocks.Receiver	Organization.Receiver.size_and_split	The contact recurrence, period, fourteen representatives, initial split and separating codes. Both lower bounds are proved in the text.
+T.38	MroClocks.Receiver	Organization.Receiver.six_fixed	The contact recurrence, period, fourteen representatives, initial split and separating codes. Both lower bounds are proved in the text.
+T.38	MroClocks.Receiver	Organization.Receiver.five_adaptive	The contact recurrence, period, fourteen representatives, initial split and separating codes. Both lower bounds are proved in the text.
+T.38	MroClocks.Receiver	Organization.Receiver.contact	The contact recurrence, period, fourteen representatives, initial split and separating codes. Both lower bounds are proved in the text.
+T.38	MroClocks.Receiver	Organization.Receiver.periodic	The contact recurrence, period, fourteen representatives, initial split and separating codes. Both lower bounds are proved in the text.
+Chapter 6	Applications.Conditions	DistinctionsDynamics.Conditions.at_origin	Tests at the reference preparation and under a supplied law.
+Chapter 6	Applications.Conditions	DistinctionsDynamics.Conditions.split_readings	Tests at the reference preparation and under a supplied law.
+Chapter 6	Applications.Conditions	DistinctionsDynamics.Conditions.genuine	Tests at the reference preparation and under a supplied law.
+Chapter 6	Applications.Conditions	DistinctionsDynamics.Conditions.common_event	Tests at the reference preparation and under a supplied law.
+Chapter 6	Applications.Conditions	DistinctionsDynamics.Conditions.inactive	Tests at the reference preparation and under a supplied law.
+Chapter 6	Applications.Conditions	DistinctionsDynamics.Conditions.stationary	Tests at the reference preparation and under a supplied law.
+Chapter 6	Applications.Conditions	DistinctionsDynamics.Conditions.supplied_law	Tests at the reference preparation and under a supplied law.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.distinction	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.mean	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.transport	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.contact	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.faithful	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.word_action	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.observed	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.native_common	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.native_split	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.equal_counts	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.uniform_error	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.midpoint_optimal	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.NativeContacts	DistinctionsDynamics.NativeContacts.no_exact_prediction	Native implementation of the specified contacts and discrimination at the selected endpoints.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.trial_eq	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.gap	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.level_eq	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.neg_hit	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.neg_run	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.neg_act	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.neg_extra	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.measure	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.labels_eq	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.neg_live	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.variation_iff	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.sufficiency_iff	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.native_selection	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.encode_recall_iff	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.encoded_certificate	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.encoded_switching	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.reverse_native	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.determined_iff	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.four_native	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.every_AB	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.second_visit	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.AB_local_limit	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.native_profile_iff	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.delivery_edge	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.ready_pair	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.delivery_fixed	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.binary_mean	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.delivery_mean	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.History	DistinctionsDynamics.ReceivingTests.delivery_stationary	Receiving events, next-attempt comparisons and constraints on the input.
+Chapter 6	Applications.Routes.Common	CommonDynamics.coordinates	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+T.38	Applications.Routes.Common	CommonDynamics.eight	The ternary recurrence returns each triple after eight steps.
+Chapter 6	Applications.Routes.Common	CommonDynamics.fixed_iff	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.key_step	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.key_path	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.same_triple	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.coordinates_determine	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.covers	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.three_outer	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.three_reach	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.three_suffice	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Common	CommonDynamics.maximal	§§6.2–6.3. Common summaries, their evolution and the classification of questions invariant under the choice of order.
+Chapter 6	Applications.Routes.Catalogue	CommonDynamics.size	Catalogue membership and multiplicities under the prescribed counts.
+Chapter 6	Applications.Routes.Catalogue	CommonDynamics.no_repetitions	Catalogue membership and multiplicities under the prescribed counts.
+Chapter 6	Applications.Routes.Catalogue	CommonDynamics.multiplicities	Catalogue membership and multiplicities under the prescribed counts.
+Chapter 6	Applications.Routes.Catalogue	CommonDynamics.members	Catalogue membership and multiplicities under the prescribed counts.
+Chapter 6	Applications.Routes.Catalogue	CommonDynamics.special	Catalogue membership and multiplicities under the prescribed counts.
+Chapter 6	Applications.Routes.Catalogue	CommonDynamics.checked	Catalogue membership and multiplicities under the prescribed counts.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.add_hit	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.add_run	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.span	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.table_ext	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.check_one	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.class_AB	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.class_closed	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.other_classes	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.closed_unresponsive	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.necessary	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Selection	CommonDynamics.selection	Classification on the finite menu and its responsiveness conditions.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.readout_eq	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.probe_uniform	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.follow_AB	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.prediction	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.to_probes	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.native_criterion	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.all_horizons	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.reading_at	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.comparison	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.past_answer	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.three_flags	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.history_from_future	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.delivery	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.stationary	Criterion on the selected event and comparisons at arbitrary horizons.
+Chapter 6	Applications.Routes.Receiving	CommonDynamics.return_interaction	Criterion on the selected event and comparisons at arbitrary horizons.
+T.38	Applications.Routes.Information	CommonDynamics.identifies	Six readings, the reversal symmetry and identification of a complete binary profile.
+T.38	Applications.Routes.Information	CommonDynamics.commute_reversal	Six readings, the reversal symmetry and identification of a complete binary profile.
+T.38	Applications.Routes.Information	CommonDynamics.preserved	Six readings, the reversal symmetry and identification of a complete binary profile.
+T.38	Applications.Routes.Information	CommonDynamics.profile_exact	Six readings, the reversal symmetry and identification of a complete binary profile.
+T.38	Applications.Routes.Information	CommonDynamics.phase	Six readings, the reversal symmetry and identification of a complete binary profile.
+Chapter 6	Applications.Routes.Information	CommonDynamics.two_miss	§6.3. Two queries can miss both a live return and a live nonreturn. This concerns deciding return alone.
+Chapter 6	Applications.Routes.Information	CommonDynamics.genuine	§6.3. Two queries can miss both a live return and a live nonreturn. This concerns deciding return alone.
+Chapter 6	Applications.Routes.Information	CommonDynamics.zero_report	§6.3. Two queries can miss both a live return and a live nonreturn. This concerns deciding return alone.
+Chapter 6	Applications.Routes.Information	CommonDynamics.two_insufficient	§6.3. Two queries can miss both a live return and a live nonreturn. This concerns deciding return alone.
+Chapter 6	Applications.Routes.Pooling	Pooled.half_read	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.half_mean	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.act_sum	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.full_turn	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.immobile	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.extent_twice	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.move_both	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.frozen	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.pair_contact	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Pooling	Pooled.pair_action	Mixture and recomputation at a shared reference.
+Chapter 6	Applications.Routes.Witness	Pooled.actual_branches	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.both_return	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.first_pool_eq	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.separate	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.expectation	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.extremes	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.pooled_endpoints	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.hidden_choice	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.one_coordinate	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Witness	Pooled.pooled_AC	Admissible alternatives, common first pooling and distinct predictions.
+Chapter 6	Applications.Routes.Calibration	Calibrated.conjugate	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.read_mix	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.mean_mix	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.fixed_mix	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.sync_step	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.original	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.calibrated_action	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.calibrated_step	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Calibration	Calibrated.transport_all	Transport under the stipulated common calibration.
+Chapter 6	Applications.Routes.Resonance	Pooled.odd_extent	Resonant extents and comparison of the specified native acts.
+Chapter 6	Applications.Routes.Resonance	Pooled.odd_reflection	Resonant extents and comparison of the specified native acts.
+Chapter 6	Applications.Routes.Resonance	Pooled.odd_step	Resonant extents and comparison of the specified native acts.
+Chapter 6	Applications.Routes.Resonance	Pooled.odd_action	Resonant extents and comparison of the specified native acts.
+Chapter 6	Applications.Routes.Resonance	Pooled.golden_resonance	Resonant extents and comparison of the specified native acts.
+Chapter 6	Applications.Routes.Resonance	Pooled.equal_pairs	Resonant extents and comparison of the specified native acts.
+Chapter 6	Applications.Routes.Obstruction	FixedExtent.integral_odds	Arithmetic obstruction to the prescribed common weights.
+Chapter 6	Applications.Routes.Obstruction	FixedExtent.odd_quotient	Arithmetic obstruction to the prescribed common weights.
+Chapter 6	Applications.Routes.Obstruction	FixedExtent.no_majority	Arithmetic obstruction to the prescribed common weights.
+Chapter 6	Applications.Routes.Necessity	FixedExtent.reweight_matrix	Necessary conditions on the reweighted alternatives.
+Chapter 6	Applications.Routes.Necessity	FixedExtent.needs_zero	Necessary conditions on the reweighted alternatives.
+Chapter 6	Applications.Routes.Necessity	FixedExtent.need_odd	Necessary conditions on the reweighted alternatives.
+Chapter 6	Applications.Routes.Necessity	FixedExtent.phase_equation	Necessary conditions on the reweighted alternatives.
+Chapter 6	Applications.Routes.Necessity	FixedExtent.unequal_weights	Necessary conditions on the reweighted alternatives.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.codes	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.counts	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.different	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.step	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.repeated	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.prediction	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.sensitive	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.consistent	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.Thirteen	DistinctionsDynamics.Thirteen.answer	A shorter catalogue under different contact counts.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.along	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.same_key	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.meet	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.same_charge	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.inc_shift	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.shift_weight	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.invariant	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.sum_shift	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.level_shift	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.after_contacts	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.one_in_three	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.SharedReference	DistinctionsDynamics.SharedReference.third	Shared invariant preparation and its level weights.
+Chapter 6	Applications.Routes.Reset	DistinctionsDynamics.Reset.same_completed_map	Endpoint equality and obstruction to consecutive resets.
+Chapter 6	Applications.Routes.Reset	DistinctionsDynamics.Reset.necessary	Endpoint equality and obstruction to consecutive resets.
+Chapter 6	Applications.Routes.Reset	DistinctionsDynamics.Reset.two_laps	Endpoint equality and obstruction to consecutive resets.
+Chapter 6	Applications.Routes.Reset	DistinctionsDynamics.Reset.witness	Endpoint equality and obstruction to consecutive resets.
+Chapter 6	Applications.Routes.RelaySignal	DistinctionsDynamics.RelaySignal.reply_blind	Local labels and signal overlap.
+Chapter 6	Applications.Routes.RelaySignal	DistinctionsDynamics.RelaySignal.relay_labels	Local labels and signal overlap.
+Chapter 6	Applications.Routes.RelaySignal	DistinctionsDynamics.RelaySignal.overlap	Local labels and signal overlap.
+Chapter 6	Applications.Routes.RelaySignal	DistinctionsDynamics.RelaySignal.site_b	Local labels and signal overlap.
+Chapter 6	Applications.Routes.RelaySignal	DistinctionsDynamics.RelaySignal.site_a	Local labels and signal overlap.
+Chapter 6	Applications.Routes.RelaySignal	DistinctionsDynamics.RelaySignal.first_walk	Local labels and signal overlap.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.local_from_joint	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.signal_transfer	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.conditional_gap	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.strict_bounds	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.mixed_level	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.double_angle	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.reading_range	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.both_outcomes	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.marked	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.duration_test	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.RelayLevels	DistinctionsDynamics.RelayLevels.recover_rates	Conditional and mixed readings at the stated levels.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.before	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.flags	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.flags_b	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.retained_b	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.displaced	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.all_pairs	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.scalar_of_pairs	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.silent	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.two_inputs	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.binary_overlap	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.loss_formula	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.sharp	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.event_gap	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.frontier	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.attained	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.row_estimate	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.residual	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.combine	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.reading_bound	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.no_gap	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.marked	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.ResponseLoss	DistinctionsDynamics.ResponseLoss.marked_cost	Response contrast, displacement and losses under the stated restrictions.
+Chapter 6	Applications.Routes.GroupReading	DistinctionsDynamics.GroupReading.unit_entry	Matrix units and component tests at a receiving group.
+Chapter 6	Applications.Routes.GroupReading	DistinctionsDynamics.GroupReading.same_edge	Matrix units and component tests at a receiving group.
+Chapter 6	Applications.Routes.GroupReading	DistinctionsDynamics.GroupReading.same_component	Matrix units and component tests at a receiving group.
+Chapter 6	Applications.Routes.GroupReading	DistinctionsDynamics.GroupReading.component_test	Matrix units and component tests at a receiving group.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.total	Fixed sectors and limits of local resolution.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.persists	Fixed sectors and limits of local resolution.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.obstruction	Fixed sectors and limits of local resolution.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.scalar_action	Fixed sectors and limits of local resolution.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.survival	Fixed sectors and limits of local resolution.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.loss	Fixed sectors and limits of local resolution.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.fixed_blocks	Fixed sectors and limits of local resolution.
+Chapter 6	Applications.Routes.LocalLimit	DistinctionsDynamics.LocalLimit.same_record	Fixed sectors and limits of local resolution.
+T.33	Readings	LocalReports.closes	The seed returns after 56 blocks and the two words agree on the exit forms. The decision and memory arguments use LocalCue and MemorySize.
+T.33	Readings	LocalReports.both	The seed returns after 56 blocks and the two words agree on the exit forms. The decision and memory arguments use LocalCue and MemorySize.
+Chapter 6	Readings	LocalReports.referenceA	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+Chapter 6	Readings	LocalReports.referenceD	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+Chapter 6	Readings	LocalReports.announcements	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+Chapter 6	Readings	LocalReports.sizes	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+Chapter 6	Readings	LocalReports.separated	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+Chapter 6	Readings	LocalReports.a_shorter	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+Chapter 6	Readings	LocalReports.shorter_fails	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+Chapter 6	Readings	LocalReports.silent_last	Related calculations for masked observation streams and windows of past reports. Window lengths refer to this separate observation scheme.
+R.58	Sharp	Sharp.half	Scalar inequality used in the two-step speed bound.
+R.58	Sharp	Sharp.den	Scalar inequality used in the two-step speed bound.
+R.58	Sharp	Sharp.excess	Scalar inequality used in the two-step speed bound.
+R.58	Sharp	Sharp.slope	Scalar inequality used in the two-step speed bound.
+R.58	Sharp	Sharp.middle	Scalar inequality used in the two-step speed bound.
+R.58	Sharp	Sharp.positive	Scalar inequality used in the two-step speed bound.
+R.58	Sharp	Sharp.sharp	Scalar inequality used in the two-step speed bound.
+R.58	Bound	Bound.residual	Spectral averages for the supplied scaled energies.
+Chapter 4	Bound	Bound.near	§4.1. Spectral estimate with nonzero residuals, used in the miss probability bound after Theorem 4.1.
+R.58	Bound	Bound.speed	Spectral averages for the supplied scaled energies.
+R.58	Bound	Bound.masses	Spectral averages for the supplied scaled energies.
+R.58	Bound	Bound.support_polynomial	Spectral averages for the supplied scaled energies.
+R.60	Budget	Budget.cost	Disjoint launch and receipt terms under the delay constraint.
+R.60	Budget	Budget.optimum	Disjoint launch and receipt terms under the delay constraint.
+R.60	Budget	Budget.one	Disjoint launch and receipt terms under the delay constraint.
+R.61	Modes	Modes.fall	Comparison of driven arms after reduction to the amplitude equations.
+R.61	Modes	Modes.driven	Comparison of driven arms after reduction to the amplitude equations.
+R.61	Modes	Modes.first	Comparison of driven arms after reduction to the amplitude equations.
+R.61	Modes	Modes.exclude	Comparison of driven arms after reduction to the amplitude equations.
+R.61	Modes	Modes.coincide	Comparison of driven arms after reduction to the amplitude equations.
+R.58	Orbit	Orbit.flow	Equations, norm, initial and delivered states and periodicity of the three-dimensional equality orbit. The text derives the invariant subspace.
+R.58	Orbit	Orbit.norm	Equations, norm, initial and delivered states and periodicity of the three-dimensional equality orbit. The text derives the invariant subspace.
+Chapter 4	Orbit	Orbit.relation	§4.1. Further identities for the orbit, including repeated returns and an estimate near delivery.
+R.58	Orbit	Orbit.start	Equations, norm, initial and delivered states and periodicity of the three-dimensional equality orbit. The text derives the invariant subspace.
+R.58	Orbit	Orbit.delivery	Equations, norm, initial and delivered states and periodicity of the three-dimensional equality orbit. The text derives the invariant subspace.
+R.58	Orbit	Orbit.periodic	Equations, norm, initial and delivered states and periodicity of the three-dimensional equality orbit. The text derives the invariant subspace.
+Chapter 4	Orbit	Orbit.cycles	§4.1. Further identities for the orbit, including repeated returns and an estimate near delivery.
+Chapter 4	Orbit	Orbit.window	§4.1. Further identities for the orbit, including repeated returns and an estimate near delivery.
+R.60	Orbit	Orbit.balance	Scalar implications for positive link strengths once the orbit equations have been reduced to individual arms.
+R.60	Orbit	Orbit.match_arms	Scalar implications for positive link strengths once the orbit equations have been reduced to individual arms.
+R.59	Passage	Passage.flip	Forward and reverse site operations.
+R.59	Passage	Passage.copy	Forward and reverse site operations.
+R.59	Passage	Passage.adjacent	Forward and reverse site operations.
+R.59	Passage	Passage.parity	Forward and reverse site operations.
+Chapter 4	Passage	Passage.minimal	§4.2. Auxiliary checks on encoding the five site symbols and on products of basis coefficients.
+Chapter 4	Passage	Passage.basis	§4.2. Auxiliary checks on encoding the five site symbols and on products of basis coefficients.
+R.59	Native	Native.complete	Completion of partial flips and their effective strengths.
+R.59	Native	Native.sum	Completion of partial flips and their effective strengths.
+R.59	Native	Native.balanced	Completion of partial flips and their effective strengths.
+R.59	Native	Native.bias	Completion of partial flips and their effective strengths.
+R.59	Native	Native.rate	Completion of partial flips and their effective strengths.
+R.59	Native	Native.field	Completion of partial flips and their effective strengths.
+R.59	Native	Native.silent	Completion of partial flips and their effective strengths.
+Chapter 6	Ternary	Ternary.correct	Auxiliary spectral obstruction on the alternating six-site orbit.
+Chapter 6	Ternary	Ternary.inverted	Auxiliary spectral obstruction on the alternating six-site orbit.
+Chapter 6	Ternary	Ternary.residue	Auxiliary spectral obstruction on the alternating six-site orbit.
+Chapter 6	Ternary	Ternary.spectrum	Auxiliary spectral obstruction on the alternating six-site orbit.
+T.33	LocalCue	LocalCue.coverage	Sufficiency of local updates and their outputs.
+T.33	LocalCue	LocalCue.runs	Sufficiency of local updates and their outputs.
+T.33	MemorySize	MemorySize.four	Memory lower bounds without assuming permutation updates.
+T.33	MemorySize	MemorySize.three	Memory lower bounds without assuming permutation updates.
+Chapter 6	Handoff	Handoff.symmetric	§6.1, after Proposition 6.1. Reversible port exchanges, the three configurations, rejection and reversal of orientation for a supplied handover opportunity.
+Chapter 6	Handoff	Handoff.path	§6.1, after Proposition 6.1. Reversible port exchanges, the three configurations, rejection and reversal of orientation for a supplied handover opportunity.
+Chapter 6	Handoff	Handoff.reject	§6.1, after Proposition 6.1. Reversible port exchanges, the three configurations, rejection and reversal of orientation for a supplied handover opportunity.
+Chapter 6	Handoff	Handoff.orientation	§6.1, after Proposition 6.1. Reversible port exchanges, the three configurations, rejection and reversal of orientation for a supplied handover opportunity.
+T.33	Handoff	Handoff.release	At an eligible contact both local guards signal and both memories clear.
+Chapter 4	Evidence	Evidence.loss	§4.4, after Theorem 4.4. Reset loss for a specified overlap and miss probability from unequal strengths.
+Chapter 4	Evidence	Evidence.earlier	§4.4, after Theorem 4.4. Reset loss for a specified overlap and miss probability from unequal strengths.
+Chapter 4	Evidence	Evidence.halfway	§4.4, after Theorem 4.4. Reset loss for a specified overlap and miss probability from unequal strengths.
+Chapter 4	Evidence	Evidence.error	§4.4, after Theorem 4.4. Reset loss for a specified overlap and miss probability from unequal strengths.
+Chapter 4	Evidence	Evidence.difference	§4.4, after Theorem 4.4. Reset loss for a specified overlap and miss probability from unequal strengths.
+T.30	Reflection	Reflection.mirror	Reflection and return for a reversible flow with the stated symmetry. The proof in the text verifies that symmetry for the native equation.
+T.30	Reflection	Reflection.reset	Reflection and return for a reversible flow with the stated symmetry. The proof in the text verifies that symmetry for the native equation.
+T.31	Reflection	Reflection.current	Changing the sign of a component preserves its squared weight and reverses a nonzero current.
+T.31	Reflection	Reflection.invisible	Changing the sign of a component preserves its squared weight and reverses a nonzero current.
+Chapter 5	Reflection	Reflection.last_fraction	An additional relation between the last occupation and the three link strengths under the stated balance equation.
+T.31	Current	Current.derivatives	The four scaled equations and opposite onward derivatives.
+T.31	Current	Current.start	The four scaled equations and opposite onward derivatives.
+T.31	Current	Current.onward	The four scaled equations and opposite onward derivatives.
+T.31	Current	Current.back	The four scaled equations and opposite onward derivatives.
+Chapter 4	Completion	Completion.least	§4.2, after Proposition 4.2. Minimal reflection counts and the two completions within the stipulated class.
+Chapter 4	Completion	Completion.alternatives	§4.2, after Proposition 4.2. Minimal reflection counts and the two completions within the stipulated class.
+Chapter 4	Completion	Completion.reflection	§4.2, after Proposition 4.2. Minimal reflection counts and the two completions within the stipulated class.
+Chapter 4	Completion	Completion.identical	§4.2, after Proposition 4.2. Minimal reflection counts and the two completions within the stipulated class.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.direction_entries	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.binary	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.measured	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.compressed	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.reverse_sample	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.recover	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.blind	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.identifies	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.exact_information	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.32	Applications.Delivery	DistinctionsDynamics.Delivery.two_readings	The pair observable, the compressed response and identification by two readings for a specified continuation. The sector reduction is in the text.
+T.31	Applications.Delivery	DistinctionsDynamics.Delivery.turning	Equal final occupation and opposite derivatives at the two visits.
+T.31	Applications.Delivery	DistinctionsDynamics.Delivery.oriented	Equal final occupation and opposite derivatives at the two visits.
+T.31	Applications.Delivery	DistinctionsDynamics.Delivery.same_reading_opposite_rates	Equal final occupation and opposite derivatives at the two visits.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.return_slope	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.return_derivatives	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.launch_calibration	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.incoming_from_return	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.matched_controls	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.from_reference	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.return_only	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.forecast_error	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+Chapter 5	Applications.Delivery	DistinctionsDynamics.Delivery.two_neighbours	§5.2. Reversal, return calibration, the finite forecast error and the two-neighbour counterexample.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.read_effect	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.terminal_effect	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.terminal_reading	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.label_compression	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.label_readings	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.preparation	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.cancel_write	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.identifiable_reading	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.recover_populations	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.conditional	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.solve_pair	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.34	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.forecast_two	Pair effects, labelled readings, cancellation of the writing parameter and prediction from two independent equations. The reader and common response are assumed.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.clock_moments	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.variance	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.sharp_clock	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.sharp_phase	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.35	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.clock_order	Ordered clock weights, the sine determinant and the withheld prediction under the sampling hypotheses.
+T.35	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.pair_sum	Ordered clock weights, the sine determinant and the withheld prediction under the sampling hypotheses.
+T.35	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.ordered_bins	Ordered clock weights, the sine determinant and the withheld prediction under the sampling hypotheses.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.binary_ambiguity	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+Chapter 5	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.column_failure	§5.3. Two orders agree on one input column and differ on the other.
+T.35	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.holdout_example	Ordered clock weights, the sine determinant and the withheld prediction under the sampling hypotheses.
+T.35	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.from_orbit	Ordered clock weights, the sine determinant and the withheld prediction under the sampling hypotheses.
+T.35	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.weighted_order	Ordered clock weights, the sine determinant and the withheld prediction under the sampling hypotheses.
+T.35	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.conditional_det	Ordered clock weights, the sine determinant and the withheld prediction under the sampling hypotheses.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.centred_signal	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.symmetric_wave	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.next_reading	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.shift	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.vanish	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.identify_spectrum	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.finite_decoder	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
+T.37	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.writer_square	The writer polynomial, binary completions, motion on the blank input and cancellation of a positive success factor. Access to the pointer levels is supplied.
+T.37	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.writer_cubic	The writer polynomial, binary completions, motion on the blank input and cancellation of a positive success factor. Access to the pointer levels is supplied.
+T.37	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.binary_writer	The writer polynomial, binary completions, motion on the blank input and cancellation of a positive success factor. Access to the pointer levels is supplied.
+T.37	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.pointer_motion	The writer polynomial, binary completions, motion on the blank input and cancellation of a positive success factor. Access to the pointer levels is supplied.
+T.37	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.successful_read	The writer polynomial, binary completions, motion on the blank input and cancellation of a positive success factor. Access to the pointer levels is supplied.
+Chapter 5	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.later_change	§5.5. Later occupation after a partial recording of the signal.
+T.36	Applications.InternalCalibration	DistinctionsDynamics.InternalCalibration.fold	Finite clock moments, sharpness on the first sweep, the one-link recurrence and uniqueness for finite exponential sums. The text relates the frequency bound to the generator.
