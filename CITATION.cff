@@ -7,7 +7,7 @@ authors:
     given-names: "Serdar"
     orcid: "https://orcid.org/0009-0005-8060-5126"
 repository-code: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records"
-license-url: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records/blob/v1.0.0/LICENSE"
+license-url: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records/blob/v1.0.1/LICENSE"
 abstract: "The formal companion covers selected steps in Volume VI on clock recovery, relay bounds, delivery and finite histories. The examples reproduce the relay curve, two clock events, the finite contact search and the repeated word calculation."
 keywords:
   - "conditional histories"
@@ -16,9 +16,9 @@ keywords:
   - "finite networks"
   - "Lean 4"
   - "formal verification"
-version: "1.0.0"
-doi: "10.5281/zenodo.25221847"
-date-released: "2026-12-15"
+version: "1.0.1"
+doi: "10.5281/zenodo.25312610"
+date-released: "2026-12-17"
 preferred-citation:
   type: report
   notes: "Working paper"
@@ -30,11 +30,11 @@ preferred-citation:
   edition: "Review edition"
   year: 2026
   copyright: "© 2026 Serdar Yaman. All rights reserved."
-  license-url: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records/blob/v1.0.0/LICENSE-DOCS"
-  version: "1.0.0"
+  license-url: "https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records/blob/v1.0.1/LICENSE-DOCS"
+  version: "1.0.1"
   collection-title: "The Mathematics of Relational Organisation"
   volume: "VI"
-  doi: "10.5281/zenodo.25221843"
+  doi: "10.5281/zenodo.25312606"
   publisher:
     name: "Zenodo"
-  date-published: "2026-12-15"
+  date-published: "2026-12-17"

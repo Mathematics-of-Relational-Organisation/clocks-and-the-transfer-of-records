@@ -1,5 +1,11 @@
 # Proof guide for Clocks and the Transfer of Records
 
+**Unified Lean library.** The library covers all eight volumes and the paper *Mathematics of Relational Organisation*. The [claim index](https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation/blob/v1.0.0/claims.tsv) links all 34 entries in Volume VI to formal statements. For example, look up VI 4.1 in [version 1.0.0](https://doi.org/10.5281/zenodo.25309815). At equality in the delay bound the proof determines the full receipt and return curve. Read the precise hypotheses and checked step for each entry.
+
+## Companion for Volume VI
+
+The selections, counts and descriptions of written arguments below refer to [the software for this edition](https://doi.org/10.5281/zenodo.25312610).
+
 The [statement index](Statements.md) lists 408 declarations. Of these, 142 support specific steps in 23 numbered entries. The other 266 are grouped by chapter as related calculations. The remaining 11 numbered entries rely on the manuscript or the cited results.
 
 - In §1.4, `aggregate_reliability` bounds the weight of reports outside the list under perfect registration. Theorem 1.7 derives its error bound from the Gram matrix in the text.

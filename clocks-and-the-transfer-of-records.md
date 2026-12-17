@@ -8,7 +8,7 @@ The Mathematics of Relational Organisation · Volume VI · Review edition · Dec
 
 © 2026 Serdar Yaman. All rights reserved.
 
-Manuscript DOI [10.5281/zenodo.25221843](https://doi.org/10.5281/zenodo.25221843)
+Manuscript DOI [10.5281/zenodo.25312606](https://doi.org/10.5281/zenodo.25312606)
 
 ## Abstract
 
@@ -1119,7 +1119,7 @@ On the specified endpoint factors, the least unital algebras needed to contain t
 1. Each $i\in I_S$ sends to $R$ with strength $A$. Its only other possible outgoing neighbour is $S$.
 2. For each $i\in I_S$, every outgoing neighbour of $R$ lies in $\{S,i\}$.
 
-Other links are unrestricted where they never act on this orbit. With $W=\sum_e a_e$, every delayed perfect delivery satisfies $WT\ge\sqrt2\,\pi$. Equality in this latter comparison selects exactly two equal links through one intermediate, up to names and isolated sites.
+Other links are unrestricted where they never act on this orbit. With $W=\sum_e a_e$, every delayed perfect delivery satisfies $WT\ge\sqrt2\,\pi$. Equality holds exactly at the first perfect receipt on a graph of two equal links through one intermediate, up to names and isolated sites.
 
 *Proof.* Call the initial vector $o$ and the first-transfer vectors $u_i$. Then $Go=\sum_i a_i u_i$, so $\sigma=A$ and delay excludes $S\to R$. In $G^2o-A^2o$ every outward two-step path $S,i,j$ to a new site has positive coefficient $a_i b_{ij}$, with $b_{ij}$ the second strength. At equality Theorem 4.1 puts that entire vector in the receiving space, so $j=R$. In $G^3o=2A^2Go$ the coefficient at $u_i$ gives
 $$
@@ -1848,6 +1848,8 @@ The [prerequisite table](proofs/prerequisites.tsv) gives the kind, title and ear
 
 ## Formal verification
 
+**[Unified Lean library](https://doi.org/10.5281/zenodo.25309815).** The index covers all 34 numbered entries and identifies the formal step for each. Entry 1.5 defines a counter. The rest of this section describes the original companion.
+
 | Record in the companion | Scope |
 |---|---|
 | `lean/` and `proofs/modules.tsv` | 48 local modules plus 31 from Volume I, 216 from II, 34 from III and seven from IV. The replay covers 336 modules. |
@@ -1888,15 +1890,15 @@ See the [local result index](results.csv) for the source lines and printed pages
 
 Run `make examples` to reproduce the counter and clock comparisons, the receiving laws, the relay curve and the finite contact calculations, including the return test on all 27 triples. No new experimental data are reported. See the [source repository](https://github.com/Mathematics-of-Relational-Organisation/clocks-and-the-transfer-of-records) for the files and instructions.
 
-**Formal companion DOI**  [10.5281/zenodo.25221847](https://doi.org/10.5281/zenodo.25221847)
+**Formal companion DOI**  [10.5281/zenodo.25312610](https://doi.org/10.5281/zenodo.25312610)
 
 ## Publication details
 
 **Serdar Yaman** · [ORCID 0009-0005-8060-5126](https://orcid.org/0009-0005-8060-5126)
 
-Volume VI · Review edition · December 2026 · v1.0.0
+Volume VI · Review edition · December 2026 · v1.0.1
 
-**Manuscript DOI**  [10.5281/zenodo.25221843](https://doi.org/10.5281/zenodo.25221843)
+**Manuscript DOI**  [10.5281/zenodo.25312606](https://doi.org/10.5281/zenodo.25312606)
 
 **Authorship and use of AI**
 

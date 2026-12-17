@@ -8,6 +8,22 @@
 
 Can a participant recognise when a record arrives and when it should pass the record on? We compare a conditional history inside one state with a sequence of actual registrations. Delayed perfect delivery at a sharp variance bound fixes a receiving curve. In a four-site relay all site probabilities can agree at two extents with opposite onward currents. A joint reading recovers the trajectory for a specified continuation. A finite contact network then separates recognising a handover from querying a probability at chosen instants.
 
+## Changes in version 1.0.1
+
+Theorem 4.3 now specifies that equality in the total-weight bound occurs at the first perfect receipt. Later perfect receipts on the same two-link graph take longer and give a strict inequality. The numbering and page references are unchanged.
+
+## Unified Lean formalisation
+
+The [Lean library](https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation) covers the eight volumes and the paper *Mathematics of Relational Organisation*. Its [claim index](https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation/blob/v1.0.0/claims.tsv) links all 34 numbered entries here to formal statements. The selection may establish a definition, an example, a supporting step or the stated result under its hypotheses. Entry 1.5 defines a counter. The [scope guide](https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation/blob/v1.0.0/SCOPE.md) describes the distinctions.
+
+**Volume VI, 4.1.** At equality in the delay bound the proof determines the full receipt and return curve. In a checkout of [the library, version 1.0.0](https://doi.org/10.5281/zenodo.25309815), run
+
+```sh
+python3 -B tools/review.py --entry VI 4.1
+```
+
+The [entry point for this book](https://github.com/Mathematics-of-Relational-Organisation/relational-organisation-lean-formalisation/blob/v1.0.0/RelationalOrganisation/Clocks/All.lean) imports its prerequisites within the unified library. For a result from that library, cite its declaration and [DOI 10.5281/zenodo.25309815](https://doi.org/10.5281/zenodo.25309815). The local `lean/` directory, proof selections and replay counts below describe the [volume companion](https://doi.org/10.5281/zenodo.25312610).
+
 ## Reading the argument
 
 Read first — Volume IV · [*Records and Prediction*](https://doi.org/10.5281/zenodo.25220276).
@@ -53,9 +69,9 @@ Use `make pdf` with Pandoc, XeLaTeX and Poppler to regenerate the PDF and page i
 
 ## Citation and reuse
 
-Serdar Yaman, *Clocks and the Transfer of Records — Conditional histories, delayed delivery and recognition*. The Mathematics of Relational Organisation · Volume VI, review edition, December 2026. [10.5281/zenodo.25221843](https://doi.org/10.5281/zenodo.25221843)
+Serdar Yaman, *Clocks and the Transfer of Records — Conditional histories, delayed delivery and recognition*. The Mathematics of Relational Organisation · Volume VI, review edition, December 2026. [10.5281/zenodo.25312606](https://doi.org/10.5281/zenodo.25312606)
 
-For a formal claim, cite the section or result number, the Lean declaration and the [formal companion](CITATION.cff), version 1.0.0. [10.5281/zenodo.25221847](https://doi.org/10.5281/zenodo.25221847)
+For a formal claim, cite the section or result number, the Lean declaration and the [formal companion](CITATION.cff), version 1.0.1. [10.5281/zenodo.25312610](https://doi.org/10.5281/zenodo.25312610)
 
 Use the exact sibling editions in [the dependency manifest](DEPENDENCIES.json). The digests refer to the corresponding `SHA256SUMS` files.
 
